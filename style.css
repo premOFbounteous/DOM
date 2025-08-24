@@ -1,214 +1,237 @@
-        *{
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-            font-family: "Poppins", sans-serif;
-        }
-        html {
-            scroll-behavior: smooth;
-            scroll-padding-top: 80px; /* navbar ki height jitni hai utna space */
-        }
-        body {
-            line-height: 1.6;
-            background: #f9fafb;
-            color: #111827;
-            display: flex;
-            flex-direction: column;
-            min-height: 100vh;
-        }
+/* === Reset === */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
 
-        /* === Navbar === */
-        .navbar {
-            background-color: darkcyan;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            padding: 1rem 2rem;
-            position: sticky;
-            top: 0;
-            z-index: 10;
-        }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 80px; /* navbar height */
+}
 
-        .navbar h1 {
-            color: white;
-        }
+body {
+  line-height: 1.6;
+  background: #f9fafb;
+  color: #111827;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
 
-        .tabs {
-            display: flex;
-            gap: 1rem;
-        }
+/* === Navbar === */
+.navbar {
+  background-color: darkcyan;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
 
-        .tab a {
-            text-decoration: none;
-            color: white;
-            padding: 8px 14px;
-            transition: 0.3s;
-            border-radius: 6px;
-        }
+.navbar h1 {
+  color: white;
+  font-size: 22px;
+}
 
-        .tab a:hover {
-            background: rgb(4, 83, 78);
-        }
+.menu-btn {
+  display: none;
+  cursor: pointer;
+  color: white;
+  font-size: 28px;
+  background: none;
+  border: none;
+}
 
-        /* === Hero / About === */
-        #home {
-            text-align: center;
-            padding: 3rem 1rem;
-        }
+/* Tabs */
+.tabs {
+  display: flex;
+  gap: 1rem;
+}
 
-        .photo {
-            width: 180px;
-            height: 180px;
-            border-radius: 50%;
-            overflow: hidden;
-            margin: 1.5rem auto;
-            border: 5px solid darkcyan;
-        }
+.tab a {
+  text-decoration: none;
+  color: white;
+  padding: 8px 14px;
+  transition: 0.3s;
+  border-radius: 6px;
+}
 
-        .photo img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-        }
+.tab a:hover {
+  background: rgb(4, 83, 78);
+}
 
-        .about p::first-letter {
-            font-size: 22px;
-            color: goldenrod;
-            font-weight: bold;
-        }
+/* === Hero / About === */
+#home {
+  text-align: center;
+  padding: 3rem 1rem;
+}
 
-        /* === Projects === */
-        #projects {
-            padding: 2rem 1rem;
-            text-align: center;
-        }
+.photo {
+  width: 180px;
+  height: 180px;
+  border-radius: 50%;
+  overflow: hidden;
+  margin: 1.5rem auto;
+  border: 5px solid darkcyan;
+}
 
-        .cards {
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 20px;
-            margin-top: 2rem;
-        }
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
 
-        .card {
-            width: 220px;
-            border: 2px solid rgb(4, 83, 78);
-            border-radius: 10px;
-            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
-            overflow: hidden;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
-        }
+.about p::first-letter {
+  font-size: 22px;
+  color: goldenrod;
+  font-weight: bold;
+}
 
-        .card img {
-            width: 100%;
-            height: 140px;
-            object-fit: cover;
-        }
+/* === Projects === */
+#projects {
+  padding: 2rem 1rem;
+  text-align: center;
+}
 
-        .card p {
-            padding: 0.8rem;
-            font-weight: 500;
-        }
+.cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+  margin-top: 2rem;
+}
 
-        .card:hover {
-            transform: translateY(-5px);
-            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
-        }
+.card {
+  width: 220px;
+  border: 2px solid rgb(4, 83, 78);
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
 
-        /* === Tech Stack === */
-        #techstack {
-            padding: 2rem 1rem;
-            background: #f0f0f0;
-            text-align: center;
-        }
+.card img {
+  width: 100%;
+  height: 140px;
+  object-fit: cover;
+}
 
-        #techstack ul {
-            list-style: none;
-            margin-top: 1rem;
-            display: flex;
-            flex-wrap: wrap;
-            justify-content: center;
-            gap: 15px;
-        }
+.card p {
+  padding: 0.8rem;
+  font-weight: 500;
+}
 
-        #techstack li {
-            background: darkcyan;
-            color: white;
-            padding: 1rem 1.5rem;
-            border-radius: 6px;
-            min-width: 120px;
-        }
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+}
 
-        /* === Contact Form === */
-        #contact {
-            padding: 2rem 1rem;
-            text-align: center;
-        }
+/* === Tech Stack === */
+#techstack {
+  padding: 2rem 1rem;
+  background: #f0f0f0;
+  text-align: center;
+}
 
-        form {
-            max-width: 400px;
-            margin: 0 auto;
-            display: flex;
-            flex-direction: column;
-            gap: 12px;
-        }
+#techstack ul {
+  list-style: none;
+  margin-top: 1rem;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+}
 
-        form input,
-        form textarea {
-            padding: 0.8rem;
-            border: 1px solid #d1d5db;
-            border-radius: 6px;
-            outline: none;
-            font-size: 1rem;
-            transition: border 0.3s;
-        }
+#techstack li {
+  background: darkcyan;
+  color: white;
+  padding: 1rem 1.5rem;
+  border-radius: 6px;
+  min-width: 120px;
+}
 
-        form input:focus,
-        form textarea:focus {
-            border-color: darkcyan;
-        }
+/* === Contact Form === */
+#contact {
+  padding: 2rem 1rem;
+  text-align: center;
+}
 
-        form button {
-            background: darkcyan;
-            color: white;
-            border: none;
-            padding: 0.8rem;
-            border-radius: 6px;
-            cursor: pointer;
-            transition: background 0.3s;
-        }
+form {
+  max-width: 400px;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
 
-        form button:hover {
-            background: rgb(4, 83, 78);
-        }
+form input,
+form textarea {
+  padding: 0.8rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  outline: none;
+  font-size: 1rem;
+  transition: border 0.3s;
+}
 
-        /* === Footer === */
-        .footer {
-            background: darkcyan;
-            color: white;
-            text-align: center;
-            padding: 1rem;
-            margin-top: auto;
-        }
+form input:focus,
+form textarea:focus {
+  border-color: darkcyan;
+}
 
- 
+form button {
+  background: darkcyan;
+  color: white;
+  border: none;
+  padding: 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
 
+form button:hover {
+  background: rgb(4, 83, 78);
+}
 
-        /* === Responsive === */
-        @media (max-width: 700px) {
-            .tabs {
-                flex-direction: column;
-                align-items: flex-start;
-            }
+/* === Footer === */
+.footer {
+  background: darkcyan;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: auto;
+}
 
-            .card {
-                width: 100%;
-                max-width: 320px;
-            }
+/* === Responsive === */
+@media (max-width: 768px) {
+  .tabs {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    background: darkcyan;
+    padding: 10px 0;
+    margin-top: 1rem;
+  }
 
-            #techstack ul {
-                flex-direction: column;
-                align-items: center;
-            }
-        }
+  .tabs.active {
+    display: flex;
+  }
+
+  .menu-btn {
+    display: block;
+  }
+
+  .card {
+    width: 100%;
+    max-width: 320px;
+  }
+
+  #techstack ul {
+    flex-direction: column;
+    align-items: center;
+  }
+}

@@ -68,3 +68,12 @@ document.addEventListener("DOMContentLoaded", () => {
         });
     });
 });
+
+document.addEventListener("DOMContentLoaded", () => {
+  const menuBtn = document.querySelector(".menu-btn");
+  const tabs = document.querySelector(".tabs");
+
+  menuBtn.addEventListener("click", () => {
+    tabs.classList.toggle("active");
+  });
+});
