@@ -1,0 +1,214 @@
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: "Poppins", sans-serif;
+        }
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 80px; /* navbar ki height jitni hai utna space */
+        }
+        body {
+            line-height: 1.6;
+            background: #f9fafb;
+            color: #111827;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* === Navbar === */
+        .navbar {
+            background-color: darkcyan;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 1rem 2rem;
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        .navbar h1 {
+            color: white;
+        }
+
+        .tabs {
+            display: flex;
+            gap: 1rem;
+        }
+
+        .tab a {
+            text-decoration: none;
+            color: white;
+            padding: 8px 14px;
+            transition: 0.3s;
+            border-radius: 6px;
+        }
+
+        .tab a:hover {
+            background: rgb(4, 83, 78);
+        }
+
+        /* === Hero / About === */
+        #home {
+            text-align: center;
+            padding: 3rem 1rem;
+        }
+
+        .photo {
+            width: 180px;
+            height: 180px;
+            border-radius: 50%;
+            overflow: hidden;
+            margin: 1.5rem auto;
+            border: 5px solid darkcyan;
+        }
+
+        .photo img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .about p::first-letter {
+            font-size: 22px;
+            color: goldenrod;
+            font-weight: bold;
+        }
+
+        /* === Projects === */
+        #projects {
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        .cards {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 2rem;
+        }
+
+        .card {
+            width: 220px;
+            border: 2px solid rgb(4, 83, 78);
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .card img {
+            width: 100%;
+            height: 140px;
+            object-fit: cover;
+        }
+
+        .card p {
+            padding: 0.8rem;
+            font-weight: 500;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 6px 16px rgba(0, 0, 0, 0.2);
+        }
+
+        /* === Tech Stack === */
+        #techstack {
+            padding: 2rem 1rem;
+            background: #f0f0f0;
+            text-align: center;
+        }
+
+        #techstack ul {
+            list-style: none;
+            margin-top: 1rem;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        #techstack li {
+            background: darkcyan;
+            color: white;
+            padding: 1rem 1.5rem;
+            border-radius: 6px;
+            min-width: 120px;
+        }
+
+        /* === Contact Form === */
+        #contact {
+            padding: 2rem 1rem;
+            text-align: center;
+        }
+
+        form {
+            max-width: 400px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        form input,
+        form textarea {
+            padding: 0.8rem;
+            border: 1px solid #d1d5db;
+            border-radius: 6px;
+            outline: none;
+            font-size: 1rem;
+            transition: border 0.3s;
+        }
+
+        form input:focus,
+        form textarea:focus {
+            border-color: darkcyan;
+        }
+
+        form button {
+            background: darkcyan;
+            color: white;
+            border: none;
+            padding: 0.8rem;
+            border-radius: 6px;
+            cursor: pointer;
+            transition: background 0.3s;
+        }
+
+        form button:hover {
+            background: rgb(4, 83, 78);
+        }
+
+        /* === Footer === */
+        .footer {
+            background: darkcyan;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: auto;
+        }
+
+ 
+
+
+        /* === Responsive === */
+        @media (max-width: 700px) {
+            .tabs {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .card {
+                width: 100%;
+                max-width: 320px;
+            }
+
+            #techstack ul {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
